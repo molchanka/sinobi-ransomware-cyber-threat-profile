@@ -1,18 +1,24 @@
-# Sinobi Ransomware
+<h1 align="center">
+Sinobi Ransomware
+</h1>
 
-![title](images/sinobi.png)
+<p align="center">
+<img src="images/sinobi.png" width="100" height="100" border="10"/>
+</p>
 
-Latest reported incident connected to Sinobi ransomware is the James Scott Farrin data breach on October 7, 2025 [[1]](#references). James Scott Farrin is a USA-based law firm, and it suffered a Sinobi attack with a reported leak size of 700GB. James Scott Farrin is one of the many victims of Sinobi – a ransomware name that began to appear in the dark web starting from early July 2025 [[2]](#references).
-The most extensive article available about real-world deployment is provided by the eSentire’s Threat Response Unit (TRU), dated August 27, 2025 [[3]](#references).
+<p align="center">
+Latest reported incident connected to Sinobi ransomware is the James Scott Farrin data breach on October 7, 2025 <a href=#references>[1]</a>. James Scott Farrin is a USA-based law firm, and it suffered a Sinobi attack with a reported leak size of 700GB. James Scott Farrin is one of the many victims of Sinobi – a ransomware name that began to appear in the dark web starting from early July 2025 <a href=#references>[2]</a>.
+The most extensive article available about real-world deployment is provided by the eSentire’s Threat Response Unit (TRU), dated August 27, 2025 <a href=#references>[3]</a>.
+</p>
 
 ## Table of Contents
 
-- [Role of the Malware](#1-role-of-the-malware)
-- [Enabling Factors](#2-enabling-factors)
-- [Tactics, Techniques, and Procedures](#3-tactics-techniques-and-procedures)
-- [Indicators of Compromise](#4-indicators-of-compromise)
-- [Indicators of Attack](#5-indicators-of-attack)
-- [References](#references)
+[Role of the Malware](#role-of-the-malware)<br>
+[Enabling Factors](#enabling-factors)<br>
+[Tactics, Techniques, and Procedures](#tactics-techniques-and-procedures)<br>
+[Indicators of Compromise](#indicators-of-compromise)<br>
+[Indicators of Attack](#indicators-of-attack)<br>
+[References](#references)<br>
 
 
 ## Role of the Malware
@@ -38,7 +44,7 @@ The Sinobi group targeted the victim by using compromised VPN credentials. These
 Attackers have attempted to and have successfully uninstalled endpoint detection and response (EDR) software like Carbon Black due to the victim company storing the de-registration code on an accessible file server.
 Beyond the root causes highlighted from the eSentire report, it is reported that Sinobi ransomware could be distributed through infected email attachments and technical support scams, so the list of general enabling factors for a Sinobi deployment would be expanded with unpreparedness for social engineering attacks, as well as downloading untrusted pirated software and visiting torrent websites [[4]](#references). It is also reported, that Sinobi primarily targets Windows OS systems, as well as can infect connected USB devices to further spread itself [[5]](#references) – another general enabling factor for Sinobi infection would be unprotected USB flash drives.
 
-## Tactics, Techniques, and Procedures (TTPs)
+## Tactics, Techniques, and Procedures
 
 | **Tactic**                    | **Technique**                                                         | **Procedures**                                                                                                                            |
 | ----------------------------- | --------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
@@ -125,9 +131,15 @@ Based on the available Sinobi research, outlined TTPs and IoCs, possible Indicat
 ## References
 
 [1]	Breachsense. “James Scott Farrin, Data Breach on October 07, 2025.” Breachsense. Accessed: Oct. 11, 2025. [Online.] Available: https://www.breachsense.com/breaches/james-scott-farrin-data-breach 
+
 [2]	StealthMole Intelligence Hub. “Sinobi Ransomware: Between Real Leaks and Fabricated Personas.” StealthMole. Accessed: Oct. 11, 2025. [Online.] Available: https://stealthmole-intelligence-hub.blogspot.com/2025/10/sinobi-ransomware-between-real-leaks.html 
+
 [3]	eSentire Threat Response Unit. “Threat Actors Deploy Sinobi Ransomware via Compromised SonicWall SSL VPN Credentials.” eSentire. Accessed: Oct 11, 2025. [Online.] Available: https://www.esentire.com/blog/threat-actors-deploy-sinobi-ransomware-via-compromised-sonicwall-ssl-vpn-credentials 
+
 [4]	T. Meskauskas. “Sinobi (.SINOBI) ransomware virus - removal and decryption options.” PCrisk. Accessed: Oct. 11, 2025. [Online]. Available: https://www.pcrisk.com/removal-guides/33328-sinobi-ransomware 
+
 [5]	CYFIRMA Research and Advisory Team. “Weekly Intelligence Report – 11 July 2025.” CYFIRMA. Accessed: Oct. 11, 2025. [Online]. Available: https://www.cyfirma.com/news/weekly-intelligence-report-11-july-2025 
+
 [6]	K. Baldoni. “Threat Actor Profile: Sinobi.” Surefire Cyber. Accessed: Oct. 11, 2025. [Online]. Available: https://www.surefirecyber.com/threat-actor-profile-sinobi 
+
 [7]	VirusTotal. “File - 1b2a1e41a7f65b8d9008aa631f113cef36577e912c13f223ba8834bbefa4bd14.” VirusTotal. Accessed: Oct. 12, 2025. [Online]. Available: https://www.virustotal.com/gui/file/1b2a1e41a7f65b8d9008aa631f113cef36577e912c13f223ba8834bbefa4bd14 
