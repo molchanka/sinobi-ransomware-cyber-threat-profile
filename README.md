@@ -126,8 +126,6 @@ Based on the available Sinobi research, outlined TTPs and IoCs, possible Indicat
 - Long TLS sessions
 - Suspicious ASN communication
 
----
-
 ## References
 
 [1]	Breachsense. “James Scott Farrin, Data Breach on October 07, 2025.” Breachsense. Accessed: Oct. 11, 2025. [Online.] Available: https://www.breachsense.com/breaches/james-scott-farrin-data-breach 
