@@ -3,7 +3,7 @@ Sinobi Ransomware
 </h1>
 
 <p align="center">
-<img src="images/sinobi.png" width="100" height="100" border="10"/>
+<img src="" width="100" height="100" border="10"/>
 </p>
 
 <p align="center">
